@@ -46,14 +46,14 @@ const littlePines=Array.from({length:26},(_,i)=>({x:i*12+rr(-4,4),y:rr(276,299),
 const tierData=[{top:233,base:316,w:96},{top:189,base:274,w:78},{top:145,base:226,w:60},{top:111,base:181,w:42},{top:88,base:144,w:25}];
 const needlePatterns=tierData.map((t,idx)=>Array.from({length:34-idx*4},()=>({y:rr(.23,.94),x:rr(-.82,.82),len:rr(2,7),phase:rr(0,6.28),light:rand()>.52})));
 const gifts=[
- {name:'草莓糖果',y:135,r:20,a:0.22,body:'#e87588',side:'#a7456a',ribbon:'#ffdf9a',text:'噗哟！把今天所有的烦恼装进袜子，明天一早就会变成草莓糖果啦！......'},
- {name:'暖乎乎的拥抱',y:167,r:32,a:2.40,body:'#78b9be',side:'#43828d',ribbon:'#fff0c8',text:'送你一个超大号的暖乎乎拥抱！冬天再冷，也要把自己裹成一颗快乐的小团子喔......'},
- {name:'满满好运',y:216,r:48,a:.83,body:'#dfb15d',side:'#ac724e',ribbon:'#f9e5c4',text:'叮咚！你的好运已签收，保质期是一整年！记得每天都分一点给自己的快乐哦......'},
- {name:'星星碎片',y:218,r:49,a:3.88,body:'#a5a0e0',side:'#70649d',ribbon:'#f9d1b3',text:'偷偷摘一颗星星放进你的口袋。以后遇到黑乎乎的夜晚，就拿出来照照路吧......'},
- {name:'好梦配方',y:261,r:62,a:5.63,body:'#f3a5a3',side:'#b65e78',ribbon:'#fff1d2',text:'圣诞老人说，今晚的梦会额外加一勺棉花糖。卡比已经替你试吃过啦！......'},
- {name:'快乐充值',y:263,r:63,a:1.96,body:'#7eaf89',side:'#497a72',ribbon:'#ffe195',text:'哔——快乐电量已充到百分之百！不够的话，再来找卡比蹭一点能量吧......'},
- {name:'美味圣诞',y:301,r:78,a:4.69,body:'#e47970',side:'#a94d58',ribbon:'#ffe1a1',text:'愿你有吃不完的好吃的、睡不够才怪的好觉，还有怎么笑都不会用光的快乐......'},
- {name:'闪闪发光的你',y:303,r:79,a:2.90,body:'#79aeda',side:'#456b9e',ribbon:'#f9e1aa',text:'不必每天都闪闪发光呀，偶尔做一颗懒洋洋的小星星也很棒！圣诞快乐，噗哟......'}
+ {name:'美味猪脚饭',y:135,r:20,a:0.22,body:'#e87588',side:'#a7456a',ribbon:'#ffdf9a',text:'别再吃了，猪！嘻嘻......'},
+ {name:'福灵剂',y:167,r:32,a:2.40,body:'#78b9be',side:'#43828d',ribbon:'#fff0c8',text:'希望你每天都能睡个好觉，腰不疼，少点烦心事。工作也越来越顺利......'},
+ {name:'蜂蜜苹果',y:216,r:48,a:.83,body:'#dfb15d',side:'#ac724e',ribbon:'#f9e5c4',text:'平安夜了，可以送我一个苹果吗？没有苹果的话，华为也可以......'},
+ {name:'惊喜彩蛋',y:218,r:49,a:3.88,body:'#a5a0e0',side:'#70649d',ribbon:'#f9d1b3',text:'恭喜你发现了隐藏彩蛋！你知道吗？如果从概率学上来说，在一趟高铁上，恰好遇到一个和自己刷着同一个直播间的人，而且这个人还正好坐在你旁边，这种概率大概得有亿万分之一吧......'},
+ {name:'圣诞礼物',y:261,r:62,a:5.63,body:'#f3a5a3',side:'#b65e78',ribbon:'#fff1d2',text:'有空把礼物发给我一下，圣诞节马上就到了，我给你准备了精美的地址......'},
+ {name:'隔音耳罩',y:263,r:63,a:1.96,body:'#7eaf89',side:'#497a72',ribbon:'#ffe195',text:'想不出什么祝福文案了，因为我爸我妈在旁边刷视频仿佛耳边有一群鸭子......'},
+ {name:'圣诞树种子',y:301,r:78,a:4.69,body:'#e47970',side:'#a94d58',ribbon:'#ffe1a1',text:'没有花，送你一颗树吧，要开心^^'},
+ {name:'能量恢复药水',y:303,r:79,a:2.90,body:'#79aeda',side:'#456b9e',ribbon:'#f9e1aa',text:'模型可以慢慢调，人不可以一直超负荷运行，偶尔摆烂也是可以的。圣诞快乐，嘻嘻......'}
 ];
 const bulbs=Array.from({length:64},(_,i)=>{const y=rr(120,303);return {y,r:(y-85)*.41,a:i*2.399963,phase:rr(0,6.28),col:['#ffce87','#e898a6','#a8d7bd','#c7b9f1'][i%4]}});
 const seen=new Set(), hits=$('hits'), pips=$('pips');let activeTargets=[],lastFocus=null, modal=null, start=performance.now(),pausedAt=0,pauseTotal=0;
